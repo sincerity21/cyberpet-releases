@@ -41,7 +41,7 @@ The result should match the release's checksum.
 
 ## Credits
 
-CyberPet scans files with [Microsoft Defender](https://www.microsoft.com/windows/comprehensive-security)
+CyberPet scans files with [Microsoft Defender](https://learn.microsoft.com/defender-endpoint/microsoft-defender-antivirus-windows)
 (built into Windows) and, optionally, [ClamAV](https://www.clamav.net) by Cisco Talos, and
 checks files and links with [VirusTotal](https://www.virustotal.com) when you add your free
 VirusTotal API key.
