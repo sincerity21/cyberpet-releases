@@ -41,25 +41,9 @@ The result should match the release's checksum.
 
 ## Credits
 
-CyberPet is a final year project by students of the German-Malaysian Institute:
-**Sadia, Amelia, Fawwaz and Iman**.
-
-It's built on, and gratefully uses:
-
-| | |
-|---|---|
-| The desktop pet | [Godot Engine](https://godotengine.org) |
-| The security agent | [Python](https://www.python.org), [FastAPI](https://fastapi.tiangolo.com), [Uvicorn](https://www.uvicorn.org), [pywebview](https://pywebview.flowrl.com), [PyInstaller](https://pyinstaller.org) and the other packages listed in `THIRD-PARTY-NOTICES.txt` |
-| Virus scanning | [Microsoft Defender](https://www.microsoft.com/windows/comprehensive-security) (built into Windows) and, optionally, [ClamAV](https://www.clamav.net) by Cisco Talos |
-| Threat lists | the [CERT Polska Warning List](https://cert.pl/en/warning-list/) and [HaGeZi's Threat Intelligence Feeds](https://github.com/hagezi/dns-blocklists) |
-| Where links really go | [ClearURLs](https://github.com/ClearURLs/Rules) redirect rules, the [Public Suffix List](https://publicsuffix.org) and [Unicode's confusables data](https://www.unicode.org/reports/tr39/) |
-| Link Guard ideas | [URLCheck](https://github.com/TrianguloY/URLCheck) by TrianguloY (CC BY 4.0), whose ideas CyberPet reimplements |
-| Fonts | [Nunito](https://github.com/googlefonts/nunito) and W95FA by Alina Sava ([FontsArena](https://fontsarena.com)), both SIL Open Font License |
-
-## Licences
-
-CyberPet is free to download and use. The third-party software, fonts and data it includes
-keep their own licences, listed in full in `THIRD-PARTY-NOTICES.txt`, which is installed
-next to CyberPet and attached to each release.
+CyberPet scans files with [Microsoft Defender](https://www.microsoft.com/windows/comprehensive-security)
+(built into Windows) and, optionally, [ClamAV](https://www.clamav.net) by Cisco Talos, and
+checks files and links with [VirusTotal](https://www.virustotal.com) when you add your free
+VirusTotal API key.
 
 Questions or problems: use the Contact Us link on [cyberpet.my](https://cyberpet.my).
