@@ -4,9 +4,9 @@ CyberPet is a little alien that lives on your Windows desktop and looks after yo
 checks the files you download or drop on it, the links you open in your browser and the USB
 drives you plug in, and tells you straight away if something looks dangerous.
 
-**[Download the latest version](https://github.com/sincerity21/cyberpet-releases/releases/latest)**
-(`CyberPetSetup-<version>.exe` under *Assets*) · [What's new](https://cyberpet.my/changelog) ·
-[cyberpet.my](https://cyberpet.my)
+**[Download CyberPet](https://github.com/sincerity21/cyberpet-releases/releases/latest/download/CyberPetSetup.exe)**
+(`CyberPetSetup.exe`, always the newest version) · [All releases](https://github.com/sincerity21/cyberpet-releases/releases) ·
+[What's new](https://cyberpet.my/changelog) · [cyberpet.my](https://cyberpet.my)
 
 This repository only hosts the installers. CyberPet's source code isn't public yet.
 
@@ -19,7 +19,8 @@ This repository only hosts the installers. CyberPet's source code isn't public y
 
 ## Installing
 
-1. Download `CyberPetSetup-<version>.exe` from the [latest release](https://github.com/sincerity21/cyberpet-releases/releases/latest).
+1. Download [`CyberPetSetup.exe`](https://github.com/sincerity21/cyberpet-releases/releases/latest/download/CyberPetSetup.exe),
+   which is always the newest version. Older versions are on the [releases](https://github.com/sincerity21/cyberpet-releases/releases) page.
 2. Run it. The installer isn't code-signed yet, so Windows may say **Windows protected your
    PC**: click **More info**, then **Run anyway**. Your browser may also say the file isn't
    commonly downloaded; choose to keep it.
@@ -34,7 +35,7 @@ Quarantine are kept.
 Each release lists the installer's SHA-256 (also in `SHA256SUMS.txt`). In PowerShell:
 
 ```powershell
-Get-FileHash .\CyberPetSetup-<version>.exe -Algorithm SHA256
+Get-FileHash .\CyberPetSetup.exe -Algorithm SHA256
 ```
 
 The result should match the release's checksum.
